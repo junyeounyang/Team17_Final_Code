@@ -1,0 +1,14 @@
+# 학습·수집 결과와 파이썬 캐시는 저장소에 올리지 않는다
+__pycache__/
+*.pyc
+/results/
+/data/
+/data_final/
+/data_final_test/
+/logs_*/
+/STOP
+*.tmp.npz
+/occ_night*/
+/mem_pairs*/
+/siren_diag*.txt
+*.log
